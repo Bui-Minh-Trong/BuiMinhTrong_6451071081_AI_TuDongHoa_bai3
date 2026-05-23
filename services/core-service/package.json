@@ -1,0 +1,15 @@
+{
+  "name": "core-service",
+  "version": "1.0.0",
+  "description": "Core service for analyzing Facebook comments and routing replies",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.8",
+    "dotenv": "^16.4.5",
+    "kafkajs": "^2.2.4",
+    "uuid": "^9.0.1"
+  }
+}
