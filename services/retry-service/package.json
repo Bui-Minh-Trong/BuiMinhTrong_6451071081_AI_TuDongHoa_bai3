@@ -1,0 +1,13 @@
+{
+  "name": "retry-service",
+  "version": "1.0.0",
+  "description": "Retry service with exponential backoff and DLQ capabilities",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "kafkajs": "^2.2.4"
+  }
+}
